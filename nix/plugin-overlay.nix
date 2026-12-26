@@ -46,6 +46,21 @@ in
     indent-blankline-nvim = mkNvimPlugin inputs.indent-blankline-nvim "indent-blankline-nvim";
     nvim-treesitter = mkNvimPlugin inputs.nvim-treesitter "nvim-treesitter";
     nvim-treesitter-parser-registry = mkNvimPlugin inputs.nvim-treesitter-parser-registry "nvim-treesitter-parser-registry";
+    # Blood: tree-sitter parser (ABI 15, pre-generated parser.c in mirror repo)
+    tree-sitter-blood = prev.pkgs.neovimUtils.grammarToPlugin (
+      prev.pkgs.tree-sitter.buildGrammar {
+        language = "blood";
+        version = inputs.tree-sitter-blood.lastModifiedDate;
+        src = inputs.tree-sitter-blood;
+      }
+    );
+    # Blood: upstream nvim runtime (ftdetect, ftplugin, indent, nvim queries)
+    blood-nvim = prev.pkgs.vimUtils.buildVimPlugin {
+      pname = "blood-nvim";
+      version = inputs.blood.lastModifiedDate;
+      src = "${inputs.blood}/editors/nvim";
+      doCheck = false;
+    };
     markview-nvim = mkNvimPlugin inputs.markview-nvim "markview-nvim";
     noice-nvim = mkNvimPlugin inputs.noice-nvim "noice-nvim";
     nvim-metals = mkNvimPlugin inputs.nvim-metals "nvim-metals";

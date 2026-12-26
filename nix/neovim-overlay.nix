@@ -63,6 +63,8 @@ let
     indent-blankline-nvim
     nvim-treesitter
     nvim-treesitter-parser-registry
+    tree-sitter-blood
+    blood-nvim
     markview-nvim
     noice-nvim
     nvim-metals

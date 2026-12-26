@@ -117,6 +117,14 @@
       url = "github:neovim-treesitter/treesitter-parser-registry";
       flake = false;
     };
+    tree-sitter-blood = {
+      url = "github:anomalyco/tree-sitter-blood";
+      flake = false;
+    };
+    blood = {
+      url = "github:anomalyco/blood";
+      flake = false;
+    };
     markview-nvim = {
       url = "github:OXY2DEV/markview.nvim";
       flake = false;

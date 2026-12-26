@@ -32,6 +32,22 @@
         "type": "github"
       }
     },
+    "blood": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798305309,
+        "narHash": "sha256-jBqtjbEyJP33MRxCCZrkpRHF1z50322WVoAOhXXsDZg=",
+        "owner": "anomalyco",
+        "repo": "blood",
+        "rev": "aa1690300756dc7e4244a7a47707fd170d37af2d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "anomalyco",
+        "repo": "blood",
+        "type": "github"
+      }
+    },
     "cmp-luasnip": {
       "flake": false,
       "locked": {
@@ -1040,6 +1056,7 @@
       "inputs": {
         "actions-preview-nvim": "actions-preview-nvim",
         "autoclose-nvim": "autoclose-nvim",
+        "blood": "blood",
         "cmp-luasnip": "cmp-luasnip",
         "cmp-nvim-lsp": "cmp-nvim-lsp",
         "conform-nvim": "conform-nvim",
@@ -1106,6 +1123,7 @@
         "telescope-undo-nvim": "telescope-undo-nvim",
         "tidy-nvim": "tidy-nvim",
         "tla-nvim": "tla-nvim",
+        "tree-sitter-blood": "tree-sitter-blood",
         "trouble-nvim": "trouble-nvim",
         "undotree": "undotree",
         "unicode-vim": "unicode-vim",
@@ -1402,6 +1420,22 @@
       "original": {
         "owner": "susliko",
         "repo": "tla.nvim",
+        "type": "github"
+      }
+    },
+    "tree-sitter-blood": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797937257,
+        "narHash": "sha256-5QUow1++wPsIuoDDuCIO/WQfLENPzgGqlgAFRE8BxIc=",
+        "owner": "anomalyco",
+        "repo": "tree-sitter-blood",
+        "rev": "53868306130cb4039580b2d12bf9d57684f93ab8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "anomalyco",
+        "repo": "tree-sitter-blood",
         "type": "github"
       }
     },
